@@ -1,0 +1,21 @@
+{
+    "full_name": "Josue David Roque Castillo",
+    "name": "Josue",
+    "current_role": "Ingeniero de IA",
+    "location": "Lima - Perú",
+    "email": "josueroque@naruxt.com",
+    "linkedin": "linkedin.com/in/josueroque",
+    "specialties": [
+      "Your specialty 1",
+      "Your specialty 2",
+      "Your specialty 3"
+    ],
+    "years_experience": 10,
+    "education": [
+      {
+        "degree": "Your Degree",
+        "institution": "Your University",
+        "year": "2020"
+      }
+    ]
+  }
